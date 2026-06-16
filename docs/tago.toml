@@ -1,0 +1,10 @@
+title       = "xigua"
+baseURL     = "https://xigua-cli.tamnd.com/"
+description = "Xigua Video (西瓜视频) content from the terminal"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/xigua-cli"
